@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStream - Premium Movie Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Cine<span style="color: white;">Stream</span></a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#fav">Favorite</a></li>
+                    <li><a href="#topRated">Top Rated Movies</a></li>
+                    <li><a href="#series">Series</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" style="color: white; font-size: 1.2rem;"><i class="fas fa-search"></i></a>
+                    <a href="#" style="color: white; font-size: 1.2rem; margin-left: 20px;"><i
+                            class="fas fa-bell"></i></a>
+                    <a href="#" style="margin-left: 20px;"><img
+                            src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="User"
+                            style="width: 35px; height: 35px; border-radius: 50%; vertical-align: middle; border: 2px solid var(--accent-color);"></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span
+                style="color: var(--accent-color); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; display: block;">New
+                Release</span>
+            <h1>Unlimited Movies, <br>TV Shows, & More.</h1>
+            <p>Watch anywhere. Cancel anytime. Experience the best in entertainment with our premium streaming service.
+            </p>
+            <div class="hero-btns">
+                <button class="btn btn-primary"><i class="fas fa-play" style="margin-right: 10px;"></i> Watch
+                    Now</button>
+                <button class="btn btn-outline"><i class="fas fa-info-circle" style="margin-right: 10px;"></i> More
+                    Info</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="container" id="fav">
+        <div class="section-header">
+            <h2 class="section-title">Favorite</h2>
+        </div>
+
+        <section class="marquee-section">
+            <div class="marquee-container">
+                <h2 class="marquee-title">🔥 Phim được yêu thích nhất 🔥</h2>
+                <div class="blur-start"></div>
+                <div class="marquee-wrapper">
+                    <div class="marquee">
+                        <!-- Nhóm 1 -->
+                        <div class="movie-slide">
+                            <img src="https://wallpapercave.com/wp/wp11909577.jpg" alt="Phim 3">
+                            <p>The Dark Knight</p>
+                        </div>
+                        <div class="movie-slide">
+                            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=2070"
+                                alt="Phim 5">
+                            <p>Dune: Part Two</p>
+                        </div>
+                        <div class="movie-slide">
+                            <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?q=80&w=1935"
+                                alt="Phim 6">
+                            <p>Blade Runner 2049</p>
+                        </div>
+
+                        <!-- Nhân đôi nhóm 1 để tạo hiệu ứng vô hạn -->
+                        <div class="movie-slide">
+                            <img src="https://wallpapercave.com/wp/wp11909577.jpg" alt="Phim 3">
+                            <p>The Dark Knight</p>
+                        </div>
+                        <div class="movie-slide">
+                            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=2070"
+                                alt="Phim 5">
+                            <p>Dune: Part Two</p>
+                        </div>
+                        <div class="movie-slide">
+                            <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?q=80&w=1935"
+                                alt="Phim 6">
+                            <p>Blade Runner 2049</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="blur-end"></div>
+            </div>
+        </section>
+
+        <div class="featured">
+            <div class="featured-content">
+                <span
+                    style="background: var(--accent-color); color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; font-weight: 700; margin-bottom: 15px; display: inline-block;">FEATURED</span>
+                <h2>The Dark Knight</h2>
+                <p class="featured-desc">In a future where Earth is uninhabitable, a group of explorers must travel
+                    through a wormhole in space in an attempt to ensure humanity's survival.</p>
+                <button class="btn btn-primary">Watch Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="topRated">
+        <div class="section-header">
+            <h2 class="section-title">Top Rated Movies</h2>
+            <a href="#" style="color: var(--accent-color); font-weight: 600;">View All <i
+                    class="fas fa-chevron-right"></i></a>
+        </div>
+        <div class="movie-grid">
+            <!-- Card 1 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2025&auto=format&fit=crop"
+                    alt="Movie 1" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Interstellar Journey</h3>
+                    <div class="movie-meta">
+                        <span>2024</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.2</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070&auto=format&fit=crop"
+                    alt="Movie 2" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Cyber City</h3>
+                    <div class="movie-meta">
+                        <span>2023</span>
+                        <span class="rating"><i class="fas fa-star"></i> 8.7</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="movie-card">
+                <img src="https://wallpapercave.com/wp/wp11909577.jpg" alt="Movie 3" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">The Dark Knight</h3>
+                    <div class="movie-meta">
+                        <span>2008</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.0</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?q=80&w=1900&auto=format&fit=crop"
+                    alt="Movie 4" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Neon Dreams</h3>
+                    <div class="movie-meta">
+                        <span>2024</span>
+                        <span class="rating"><i class="fas fa-star"></i> 8.5</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2025&auto=format&fit=crop"
+                    alt="Movie 1" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Interstellar Journey</h3>
+                    <div class="movie-meta">
+                        <span>2024</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="container">
+        <div class="featured">
+            <div class="featured-content" style="text-align: center;">
+                <span
+                    style="background: var(--accent-color); color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; font-weight: 700; margin-bottom: 15px; display: inline-block;">TOP
+                    RATED</span>
+                <div class="center">
+                    <h2>The Dark Knight</h2>
+                    <p class="featured-desc">In a future where Earth is uninhabitable, a group of explorers must travel
+                        through a wormhole in space in an attempt to ensure humanity's survival.</p>
+                    <button class="btn btn-primary">Watch Trailer</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Section -->
+    <section class="container" id="series">
+        <div class="section-header">
+            <h2 class="section-title">Series</h2>
+        </div>
+        <div class="movie-grid">
+            <!-- Card 5 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=2070&auto=format&fit=crop"
+                    alt="Movie 5" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Red Notice</h3>
+                    <div class="movie-meta">
+                        <span>2023</span>
+                        <span class="rating"><i class="fas fa-star"></i> 7.8</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?q=80&w=1935&auto=format&fit=crop"
+                    alt="Movie 6" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Dune: Part Two</h3>
+                    <div class="movie-meta">
+                        <span>2024</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.4</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 7 -->
+            <div class="movie-card">
+                <img src="https://th.bing.com/th/id/R.4a730265aa78116a07f05004ee4341d8?rik=Mbz4zc6mqSIqrA&pid=ImgRaw&r=0"
+                    alt="Movie 7" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Wednesday</h3>
+                    <div class="movie-meta">
+                        <span>2017</span>
+                        <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 8 -->
+            <div class="movie-card">
+                <img src="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1IDn8h.img?w=1920&h=1080&m=4&q=88"
+                    alt="Movie 8" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Harry Potter</h3>
+                    <div class="movie-meta">
+                        <span>2001</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="movie-card">
+                <img src="https://th.bing.com/th/id/R.d90579bb70e7f4b316b086084bd00453?rik=kQAsbg34MMNLgw&pid=ImgRaw&r=0"
+                    alt="Movie 8" class="movie-poster">
+                <div class="movie-info">
+                    <h3 class="movie-title">Fast & Furious</h3>
+                    <div class="movie-meta">
+                        <span>2024</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>
+                &copy;2025 CineStream. All rights reserved.
+                Made with ❤️ by
+                <a href="https://github.com/votrongnhia1234" target="_blank"
+                    style="color: #febcb5; text-decoration: none;">
+                    <strong>Trong Nghia Dev</strong>
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
